@@ -41,3 +41,17 @@ Verified output:
 ## License
 
 MIT — see `LICENSE`.
+
+---
+
+## Free Web Calculators, Guides & Full Offline Suite (30 Tools)
+
+| Tier | What You Get | Link |
+|---|---|---|
+| **Free Lite (MIT)** | Core zero-dependency offline Python CLI in this repo | Included here |
+| **Pro Edition** | Full offline automation, HTML/CSV/JSON executive reports & edge-case checks | [n8n Finance Ops Pack ($29) / 2-in-1 Bundle ($49)](https://jess-dev-tools.myshoppex.io/product/n8n-2-in-1-complete-finance-e-commerce-ops-bundle-v1-0-5-production-templates-49-value-78-save-37) |
+| **All-Access Mega Bundle v2.2 ($129, Save 68%)** | All **30 offline Python CLIs, n8n packs & vaults** (15 unified modules, one-time download) | [Get All 30 Tools ($129)](https://jess-dev-tools.myshoppex.io/product/all-access-complete-mega-bundle-v2-0-every-offline-tool-n8n-workflow-129-value-397-save-68) |
+
+- **Free Interactive Calculator (Zero Backend)**: [Free Shopify & Stripe Fee Calculator](https://jessjcccc-cloud.github.io/tools/shopify-stripe-fee-calculator.html)
+- **In-Depth Offline Guide**: [Self-Hosted n8n Finance & E-Commerce Workflows Guide](https://jessjcccc-cloud.github.io/guides/self-hosted-n8n-finance-ecommerce-workflows.html)
+- **Full 30-Tool Catalog & 4 Free Calculators**: [Jess Dev Tools](https://jessjcccc-cloud.github.io/)
