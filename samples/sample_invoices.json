@@ -1,0 +1,38 @@
+[
+  {
+    "vendor": "CloudHost Pro",
+    "invoice_date": "2026-12-01",
+    "invoice_number": "INV-1041",
+    "currency": "USD",
+    "subtotal": "120.00",
+    "tax": "9.60",
+    "total": "129.60"
+  },
+  {
+    "vendor": "Nordic Design Studio",
+    "invoice_date": "2026-12-05",
+    "invoice_number": "INV-1042",
+    "currency": "EUR",
+    "subtotal": "450.00",
+    "tax": "90.00",
+    "total": "540.00"
+  },
+  {
+    "vendor": "QuickShip Logistics",
+    "invoice_date": "2026-12-09",
+    "invoice_number": "INV-1043",
+    "currency": "USD",
+    "subtotal": "85.00",
+    "tax": "8.50",
+    "total": "99.00"
+  },
+  {
+    "vendor": "",
+    "invoice_date": "12/14/2026",
+    "invoice_number": "",
+    "currency": "USD",
+    "subtotal": "60.00",
+    "tax": "0.00",
+    "total": "60.00"
+  }
+]
